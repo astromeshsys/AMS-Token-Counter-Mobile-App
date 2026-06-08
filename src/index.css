@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Space Grotesk", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Cyber mesh grids as defined in the Geometric Balance design theme */
+.grid-bg {
+  background-image: 
+    linear-gradient(rgba(30, 41, 59, 0.45) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(30, 41, 59, 0.45) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+/* Glow styling for primary statistics and counters */
+.cyan-glow {
+  text-shadow: 0 0 15px rgba(6, 182, 212, 0.65);
+}
+
+/* Heavy, stylized high-contrast typeface pairings for bold headlines */
+.slab-font {
+  font-family: 'Trebuchet MS', "Space Grotesk", sans-serif;
+  font-weight: 900;
+  letter-spacing: -0.05em;
+}
+
+/* Scrollbar customizations */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(5, 7, 10, 0.85);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(6, 182, 212, 0.25);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(6, 182, 212, 0.6);
+}
+

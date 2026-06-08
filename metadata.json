@@ -1,0 +1,6 @@
+{
+  "name": "Quantum-Proof Code Token Counter",
+  "description": "Real-time incremental code token and line counter designed for developers on the go, with absolute offline/online privacy guarantees.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
